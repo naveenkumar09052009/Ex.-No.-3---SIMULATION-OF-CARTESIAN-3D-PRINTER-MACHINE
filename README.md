@@ -50,6 +50,14 @@
 
 
 ## Output:
+
+<img width="1247" height="817" alt="Screenshot 2026-12-01 160605" src="https://github.com/user-attachments/assets/f076a9de-f2d3-4fa9-a194-f4f17c66c991" />
+
+<img width="1520" height="807" alt="Screenshot 2026-12-01 160636" src="https://github.com/user-attachments/assets/2b3ad4d0-45ab-4d86-bfa8-7a2df2997e49" />
+
+<img width="1445" height="797" alt="Screenshot 2026-12-01 160651" src="https://github.com/user-attachments/assets/d1784366-e350-4949-a188-5bd395ecbc70" />
+
+
 <img width="1216" height="876" alt="Screenshot 2026-12-01 142141" src="https://github.com/user-attachments/assets/71a5c2a4-98b3-4435-a2e5-aa758aa4d9ee" />
 
 
